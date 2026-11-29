@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "date": "2026-11-28",
- "generated_at": "2026-11-28T11:18",
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T13:31",
  "agents": {
   "active": 17,
   "total": 44
  },
  "today": {
-  "wakes": 9,
-  "done": 9,
+  "wakes": 0,
+  "done": 0,
   "errors": 0,
   "capped": 0,
   "by_hour": [
@@ -23,7 +23,7 @@
    0,
    0,
    0,
-   9,
+   0,
    0,
    0,
    0,
@@ -60,8 +60,8 @@
    "name": "Le Patron",
    "quarter": "mairie",
    "role": "Reads every report, decides what reaches Martin and hands work to the quarters.",
-   "wakes": 3,
-   "done": 3,
+   "wakes": 0,
+   "done": 0,
    "errors": 0,
    "capped": 0,
    "in_hospital": false
@@ -71,8 +71,8 @@
    "name": "Le Comptoir",
    "quarter": "business",
    "role": "Runs the business quarter and sets the day's order for its agents.",
-   "wakes": 1,
-   "done": 1,
+   "wakes": 0,
+   "done": 0,
    "errors": 0,
    "capped": 0,
    "in_hospital": false
@@ -104,8 +104,8 @@
    "name": "Le Tri",
    "quarter": "business",
    "role": "Sorts the inbox into piles. It reads, it never answers.",
-   "wakes": 1,
-   "done": 1,
+   "wakes": 0,
+   "done": 0,
    "errors": 0,
    "capped": 0,
    "in_hospital": false
@@ -126,8 +126,8 @@
    "name": "L'École",
    "quarter": "ecole",
    "role": "Keeps the school calendar and prepares what is due next.",
-   "wakes": 1,
-   "done": 1,
+   "wakes": 0,
+   "done": 0,
    "errors": 0,
    "capped": 0,
    "in_hospital": false
@@ -225,8 +225,8 @@
    "name": "Le Relecteur",
    "quarter": "ecole",
    "role": "Rereads every draft before Martin sees it.",
-   "wakes": 1,
-   "done": 1,
+   "wakes": 0,
+   "done": 0,
    "errors": 0,
    "capped": 0,
    "in_hospital": false
