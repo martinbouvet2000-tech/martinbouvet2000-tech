@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" role="img" aria-labelledby="t d">
 <title id="t">The agent city, one day</title>
-<desc id="d">Isometric map of 17 AI agents on duty on 2026-11-30: 7 wake-ups, 7 done, 0 errors. A building per agent, lit windows where the agent worked that day. Counters only.</desc>
+<desc id="d">Isometric map of 17 AI agents on duty on 2026-12-01: 7 wake-ups, 7 done, 0 errors. A building per agent, lit windows where the agent worked that day. Counters only.</desc>
 <defs><radialGradient id="g"><stop offset="0" stop-color="#F0883E" stop-opacity=".30"/><stop offset="1" stop-color="#F0883E" stop-opacity="0"/></radialGradient><clipPath id="isl"><polygon points="584.8,438.7 572.7,445.7 560.5,452.7 548.0,459.9 535.1,467.1 521.7,474.4 507.5,481.8 492.3,489.0 476.1,495.9 458.6,502.1 439.9,507.1 420.2,510.3 400.0,511.4 379.8,510.3 360.1,507.1 341.4,502.1 323.9,495.9 307.7,489.0 292.5,481.8 278.3,474.4 264.9,467.1 252.0,459.9 239.5,452.7 227.3,445.7 215.2,438.7 203.1,431.7 190.9,424.6 178.5,417.4 166.0,410.0 153.3,402.2 140.5,394.1 128.0,385.3 116.1,375.9 105.4,365.8 96.8,355.0 91.2,343.7 89.2,332.0 91.2,320.3 96.8,309.0 105.4,298.2 116.1,288.1 128.0,278.7 140.5,269.9 153.3,261.8 166.0,254.0 178.5,246.6 190.9,239.4 203.1,232.3 215.2,225.3 227.3,218.3 239.5,211.3 252.0,204.1 264.9,196.9 278.3,189.6 292.5,182.2 307.7,175.0 323.9,168.1 341.4,161.9 360.1,156.9 379.8,153.7 400.0,152.6 420.2,153.7 439.9,156.9 458.6,161.9 476.1,168.1 492.3,175.0 507.5,182.2 521.7,189.6 535.1,196.9 548.0,204.1 560.5,211.3 572.7,218.3 584.8,225.3 596.9,232.3 609.1,239.4 621.5,246.6 634.0,254.0 646.7,261.8 659.5,269.9 672.0,278.7 683.9,288.1 694.6,298.2 703.2,309.0 708.8,320.3 710.8,332.0 708.8,343.7 703.2,355.0 694.6,365.8 683.9,375.9 672.0,385.3 659.5,394.1 646.7,402.2 634.0,410.0 621.5,417.4 609.1,424.6 596.9,431.7"/></clipPath></defs><style>@keyframes fl{0%,100%{opacity:1}45%{opacity:.55}55%{opacity:.9}}.fl{animation:fl 7s ease-in-out infinite}@keyframes glow{0%,100%{opacity:1}50%{opacity:.6}}.glow{animation:glow 6s ease-in-out infinite}@keyframes flow{to{stroke-dashoffset:-60}}.flow{animation:flow 5s linear infinite}@keyframes ping{0%{r:3;opacity:.9}70%{r:11;opacity:0}100%{r:11;opacity:0}}.ping{animation:ping 3.2s ease-out infinite}@keyframes blink{50%{opacity:0}}.cur{animation:blink 1.05s step-end infinite}@keyframes w0{to{transform:translate(80.0px,46.2px)}}.w0{animation:w0 9.6s ease-in-out -5.4s infinite alternate}@keyframes w2{to{transform:translate(-221.6px,128.0px)}}.w2{animation:w2 15.7s ease-in-out -5.1s infinite alternate}.narrow{display:none}@media (max-width:640px){.wide{display:none}.narrow{display:inline}.map{transform:translate(-40px,30px) scale(1.1)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <rect width="1200" height="660" rx="12" fill="#08090B" stroke="#252A31"/>
 <path d="M12 0h1176a12 12 0 0 1 12 12v40H0V12A12 12 0 0 1 12 0z" fill="#14171C"/>
@@ -9,7 +9,7 @@
 <circle cx="28" cy="26" r="4" fill="#3FB950" class="ping"/>
 <text x="44" y="30.5" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="12" fill="#F0883E" letter-spacing="3" class="wide">THE CITY · 17 AGENTS ON DUTY</text>
 <text x="48" y="40" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="30" fill="#F0883E" letter-spacing="4" class="narrow">THE AGENT CITY</text>
-<text x="1172" y="30.5" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="12.5" fill="#8B949E" class="wide">founder-os · the day of 2026-11-30</text>
+<text x="1172" y="30.5" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="12.5" fill="#8B949E" class="wide">founder-os · the day of 2026-12-01</text>
 <g class="map">
 <polygon points="584.8,452.7 572.7,459.7 560.5,466.7 548.0,473.9 535.1,481.1 521.7,488.4 507.5,495.8 492.3,503.0 476.1,509.9 458.6,516.1 439.9,521.1 420.2,524.3 400.0,525.4 379.8,524.3 360.1,521.1 341.4,516.1 323.9,509.9 307.7,503.0 292.5,495.8 278.3,488.4 264.9,481.1 252.0,473.9 239.5,466.7 227.3,459.7 215.2,452.7 203.1,445.7 190.9,438.6 178.5,431.4 166.0,424.0 153.3,416.2 140.5,408.1 128.0,399.3 116.1,389.9 105.4,379.8 96.8,369.0 91.2,357.7 89.2,346.0 91.2,334.3 96.8,323.0 105.4,312.2 116.1,302.1 128.0,292.7 140.5,283.9 153.3,275.8 166.0,268.0 178.5,260.6 190.9,253.4 203.1,246.3 215.2,239.3 227.3,232.3 239.5,225.3 252.0,218.1 264.9,210.9 278.3,203.6 292.5,196.2 307.7,189.0 323.9,182.1 341.4,175.9 360.1,170.9 379.8,167.7 400.0,166.6 420.2,167.7 439.9,170.9 458.6,175.9 476.1,182.1 492.3,189.0 507.5,196.2 521.7,203.6 535.1,210.9 548.0,218.1 560.5,225.3 572.7,232.3 584.8,239.3 596.9,246.3 609.1,253.4 621.5,260.6 634.0,268.0 646.7,275.8 659.5,283.9 672.0,292.7 683.9,302.1 694.6,312.2 703.2,323.0 708.8,334.3 710.8,346.0 708.8,357.7 703.2,369.0 694.6,379.8 683.9,389.9 672.0,399.3 659.5,408.1 646.7,416.2 634.0,424.0 621.5,431.4 609.1,438.6 596.9,445.7" fill="#0B0D10" stroke="#252A31"/>
 <polygon points="584.8,438.7 572.7,445.7 560.5,452.7 548.0,459.9 535.1,467.1 521.7,474.4 507.5,481.8 492.3,489.0 476.1,495.9 458.6,502.1 439.9,507.1 420.2,510.3 400.0,511.4 379.8,510.3 360.1,507.1 341.4,502.1 323.9,495.9 307.7,489.0 292.5,481.8 278.3,474.4 264.9,467.1 252.0,459.9 239.5,452.7 227.3,445.7 215.2,438.7 203.1,431.7 190.9,424.6 178.5,417.4 166.0,410.0 153.3,402.2 140.5,394.1 128.0,385.3 116.1,375.9 105.4,365.8 96.8,355.0 91.2,343.7 89.2,332.0 91.2,320.3 96.8,309.0 105.4,298.2 116.1,288.1 128.0,278.7 140.5,269.9 153.3,261.8 166.0,254.0 178.5,246.6 190.9,239.4 203.1,232.3 215.2,225.3 227.3,218.3 239.5,211.3 252.0,204.1 264.9,196.9 278.3,189.6 292.5,182.2 307.7,175.0 323.9,168.1 341.4,161.9 360.1,156.9 379.8,153.7 400.0,152.6 420.2,153.7 439.9,156.9 458.6,161.9 476.1,168.1 492.3,175.0 507.5,182.2 521.7,189.6 535.1,196.9 548.0,204.1 560.5,211.3 572.7,218.3 584.8,225.3 596.9,232.3 609.1,239.4 621.5,246.6 634.0,254.0 646.7,261.8 659.5,269.9 672.0,278.7 683.9,288.1 694.6,298.2 703.2,309.0 708.8,320.3 710.8,332.0 708.8,343.7 703.2,355.0 694.6,365.8 683.9,375.9 672.0,385.3 659.5,394.1 646.7,402.2 634.0,410.0 621.5,417.4 609.1,424.6 596.9,431.7" fill="#111418" stroke="#252A31"/>
@@ -35,9 +35,9 @@
 <polygon points="368.6,393.3 406.7,415.3 389.5,425.2 351.4,403.2" fill="#262B33"/>
 </g>
 <ellipse cx="400.0" cy="294.6" rx="34" ry="18" fill="url(#g)" class="glow" style="animation-delay:-0.1s"/>
+<ellipse cx="405.7" cy="183.5" rx="34" ry="18" fill="url(#g)" class="glow" style="animation-delay:-0.9s"/>
 <ellipse cx="499.1" cy="274.8" rx="32" ry="17" fill="url(#g)" class="glow" style="animation-delay:-1.6s"/>
-<ellipse cx="451.4" cy="247.3" rx="32" ry="17" fill="url(#g)" class="glow" style="animation-delay:-1.3s"/>
-<ellipse cx="230.4" cy="286.9" rx="32" ry="17" fill="url(#g)" class="glow" style="animation-delay:-4.5s"/>
+<ellipse cx="230.4" cy="286.9" rx="34" ry="18" fill="url(#g)" class="glow" style="animation-delay:-4.5s"/>
 <polygon points="361.9,182.4 407.6,208.8 407.6,142.8 361.9,116.4" fill="#171B21"/>
 <polygon points="449.5,184.6 407.6,208.8 407.6,142.8 449.5,118.6" fill="#20252C"/>
 <polygon points="403.8,92.2 449.5,118.6 407.6,142.8 361.9,116.4" fill="#2A3038"/>
@@ -46,11 +46,11 @@
 <polygon points="388.0,189.7 393.0,192.7 393.0,186.1 388.0,183.1" fill="#1E232A"/>
 <polygon points="399.4,196.3 404.4,199.3 404.4,192.7 399.4,189.7" fill="#1E232A"/>
 <polygon points="365.1,162.9 370.1,165.8 370.1,159.2 365.1,156.3" fill="#1E232A"/>
-<polygon points="376.5,169.5 381.6,172.4 381.6,165.8 376.5,162.9" fill="#1E232A"/>
-<polygon points="388.0,176.1 393.0,179.0 393.0,172.4 388.0,169.5" fill="#1E232A"/>
+<polygon points="376.5,169.5 381.6,172.4 381.6,165.8 376.5,162.9" fill="#F2B66D"/>
+<polygon points="388.0,176.1 393.0,179.0 393.0,172.4 388.0,169.5" fill="#F2B66D"/>
 <polygon points="399.4,182.7 404.4,185.6 404.4,179.0 399.4,176.1" fill="#1E232A"/>
 <polygon points="365.1,149.3 370.1,152.2 370.1,145.6 365.1,142.7" fill="#1E232A"/>
-<polygon points="376.5,155.9 381.6,158.8 381.6,152.2 376.5,149.3" fill="#1E232A"/>
+<polygon points="376.5,155.9 381.6,158.8 381.6,152.2 376.5,149.3" fill="#F2B66D"/>
 <polygon points="388.0,162.5 393.0,165.4 393.0,158.8 388.0,155.9" fill="#1E232A"/>
 <polygon points="399.4,169.1 404.4,172.0 404.4,165.4 399.4,162.5" fill="#1E232A"/>
 <polygon points="365.1,135.6 370.1,138.5 370.1,131.9 365.1,129.0" fill="#1E232A"/>
@@ -58,18 +58,18 @@
 <polygon points="388.0,148.8 393.0,151.7 393.0,145.1 388.0,142.2" fill="#1E232A"/>
 <polygon points="399.4,155.4 404.4,158.3 404.4,151.7 399.4,148.8" fill="#1E232A"/>
 <polygon points="446.6,178.6 442.0,181.3 442.0,174.7 446.6,172.0" fill="#1E232A"/>
-<polygon points="436.1,184.6 431.5,187.3 431.5,180.7 436.1,178.0" fill="#1E232A"/>
-<polygon points="425.6,190.7 421.0,193.4 421.0,186.8 425.6,184.1" fill="#1E232A"/>
+<polygon points="436.1,184.6 431.5,187.3 431.5,180.7 436.1,178.0" fill="#F2B66D" class="fl" style="animation-delay:-2.1s"/>
+<polygon points="425.6,190.7 421.0,193.4 421.0,186.8 425.6,184.1" fill="#F2B66D" class="fl" style="animation-delay:-2.8s"/>
 <polygon points="415.2,196.7 410.6,199.4 410.6,192.8 415.2,190.1" fill="#1E232A"/>
 <polygon points="446.6,165.0 442.0,167.6 442.0,161.0 446.6,158.4" fill="#1E232A"/>
 <polygon points="436.1,171.0 431.5,173.7 431.5,167.1 436.1,164.4" fill="#1E232A"/>
 <polygon points="425.6,177.1 421.0,179.7 421.0,173.1 425.6,170.5" fill="#1E232A"/>
-<polygon points="415.2,183.1 410.6,185.8 410.6,179.2 415.2,176.5" fill="#1E232A"/>
-<polygon points="446.6,151.3 442.0,154.0 442.0,147.4 446.6,144.7" fill="#1E232A"/>
-<polygon points="436.1,157.4 431.5,160.0 431.5,153.4 436.1,150.8" fill="#1E232A"/>
+<polygon points="415.2,183.1 410.6,185.8 410.6,179.2 415.2,176.5" fill="#F2B66D"/>
+<polygon points="446.6,151.3 442.0,154.0 442.0,147.4 446.6,144.7" fill="#F2B66D"/>
+<polygon points="436.1,157.4 431.5,160.0 431.5,153.4 436.1,150.8" fill="#F2B66D"/>
 <polygon points="425.6,163.4 421.0,166.1 421.0,159.5 425.6,156.8" fill="#1E232A"/>
 <polygon points="415.2,169.5 410.6,172.1 410.6,165.5 415.2,162.9" fill="#1E232A"/>
-<polygon points="446.6,137.7 442.0,140.3 442.0,133.7 446.6,131.1" fill="#1E232A"/>
+<polygon points="446.6,137.7 442.0,140.3 442.0,133.7 446.6,131.1" fill="#F2B66D" class="fl" style="animation-delay:-4.2s"/>
 <polygon points="436.1,143.7 431.5,146.4 431.5,139.8 436.1,137.1" fill="#1E232A"/>
 <polygon points="425.6,149.8 421.0,152.4 421.0,145.8 425.6,143.2" fill="#1E232A"/>
 <polygon points="415.2,155.8 410.6,158.5 410.6,151.9 415.2,149.2" fill="#1E232A"/>
@@ -90,7 +90,7 @@
 <polygon points="449.5,202.2 476.2,217.6 453.3,230.8 426.7,215.4" fill="#2A3038"/>
 <polygon points="430.4,240.7 436.3,244.0 436.3,237.4 430.4,234.1" fill="#1E232A"/>
 <polygon points="443.7,248.4 449.6,251.7 449.6,245.1 443.7,241.8" fill="#1E232A"/>
-<polygon points="473.0,242.5 468.0,245.5 468.0,238.9 473.0,235.9" fill="#F2B66D"/>
+<polygon points="473.0,242.5 468.0,245.5 468.0,238.9 473.0,235.9" fill="#1E232A"/>
 <polygon points="461.6,249.1 456.5,252.1 456.5,245.5 461.6,242.5" fill="#1E232A"/>
 <polygon points="270.4,239.6 316.2,266.0 316.2,237.4 270.4,211.0" fill="#23272D"/>
 <polygon points="350.5,246.2 316.2,266.0 316.2,237.4 350.5,217.6" fill="#2C3036"/>
@@ -131,7 +131,7 @@
 <polygon points="226.6,212.1 276.2,240.7 234.2,264.9 184.7,236.3" fill="#2A3038"/>
 <polygon points="188.2,279.0 193.6,282.1 193.6,275.5 188.2,272.4" fill="#1E232A"/>
 <polygon points="200.6,286.2 206.0,289.3 206.0,282.7 200.6,279.6" fill="#1E232A"/>
-<polygon points="212.9,293.3 218.4,296.4 218.4,289.8 212.9,286.7" fill="#1E232A"/>
+<polygon points="212.9,293.3 218.4,296.4 218.4,289.8 212.9,286.7" fill="#F2B66D"/>
 <polygon points="225.3,300.5 230.8,303.6 230.8,297.0 225.3,293.9" fill="#1E232A"/>
 <polygon points="188.2,265.4 193.6,268.5 193.6,261.9 188.2,258.8" fill="#1E232A"/>
 <polygon points="200.6,272.5 206.0,275.7 206.0,269.1 200.6,265.9" fill="#1E232A"/>
@@ -147,7 +147,7 @@
 <polygon points="241.8,301.2 237.2,303.9 237.2,297.3 241.8,294.6" fill="#1E232A"/>
 <polygon points="273.2,269.5 268.6,272.1 268.6,265.5 273.2,262.9" fill="#1E232A"/>
 <polygon points="262.7,275.5 258.1,278.2 258.1,271.6 262.7,268.9" fill="#1E232A"/>
-<polygon points="252.3,281.6 247.7,284.2 247.7,277.6 252.3,275.0" fill="#1E232A"/>
+<polygon points="252.3,281.6 247.7,284.2 247.7,277.6 252.3,275.0" fill="#F2B66D"/>
 <polygon points="241.8,287.6 237.2,290.3 237.2,283.7 241.8,281.0" fill="#1E232A"/>
 <polygon points="273.2,255.8 268.6,258.5 268.6,251.9 273.2,249.2" fill="#F2B66D" class="fl" style="animation-delay:-2.6s"/>
 <polygon points="262.7,261.9 258.1,264.5 258.1,257.9 262.7,255.3" fill="#F2B66D"/>
@@ -378,14 +378,14 @@
 <circle class="w0" cx="505.3" cy="300.2" r="2.3" fill="#F0883E" opacity=".85"/>
 <circle class="w2" cx="582.9" cy="322.9" r="2.3" fill="#F5F7FA" opacity=".85"/>
 <g class="wide"><line x1="400.0" y1="144.2" x2="460.0" y2="125.2" stroke="#4A515B"/><text x="464.0" y="121.2" text-anchor="start" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="12" fill="#8B949E" letter-spacing=".6">LE PATRON <tspan fill="#F0883E">2</tspan></text></g>
-<g class="wide"><line x1="405.7" y1="114.5" x2="345.7" y2="87.5" stroke="#4A515B"/><text x="341.7" y="83.5" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="12" fill="#8B949E" letter-spacing=".6">LE COMPTOIR <tspan fill="#F0883E">0</tspan></text></g>
-<g class="wide"><line x1="230.4" y1="235.5" x2="166.4" y2="236.5" stroke="#4A515B"/><text x="162.4" y="232.5" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="12" fill="#8B949E" letter-spacing=".6">L&#39;ÉCOLE <tspan fill="#F0883E">1</tspan></text></g>
+<g class="wide"><line x1="405.7" y1="114.5" x2="345.7" y2="87.5" stroke="#4A515B"/><text x="341.7" y="83.5" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="12" fill="#8B949E" letter-spacing=".6">LE COMPTOIR <tspan fill="#F0883E">2</tspan></text></g>
+<g class="wide"><line x1="230.4" y1="235.5" x2="166.4" y2="236.5" stroke="#4A515B"/><text x="162.4" y="232.5" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="12" fill="#8B949E" letter-spacing=".6">L&#39;ÉCOLE <tspan fill="#F0883E">2</tspan></text></g>
 <g class="wide"><line x1="563.8" y1="335.6" x2="629.8" y2="282.6" stroke="#4A515B"/><text x="633.8" y="278.6" text-anchor="start" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="12" fill="#8B949E" letter-spacing=".6">LE STUDIO <tspan fill="#F0883E">0</tspan></text></g>
 <g class="wide"><line x1="257.1" y1="338.9" x2="201.1" y2="379.9" stroke="#4A515B"/><text x="197.1" y="375.9" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="12" fill="#8B949E" letter-spacing=".6">L&#39;HÔPITAL <tspan fill="#F0883E">empty</tspan></text></g>
 <g class="wide"><line x1="310.5" y1="211.3" x2="270.5" y2="162.3" stroke="#4A515B"/><text x="266.5" y="158.3" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="12" fill="#8B949E" letter-spacing=".6">LA BIBLIOTHÈQUE <tspan fill="#F0883E">0</tspan></text></g>
 </g>
 <g class="wide"><rect x="800" y="76" width="368" height="512" rx="10" fill="#101317" stroke="#232830"/>
-<text x="822" y="110" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#F0883E" letter-spacing="2">THE DAY OF 2026-11-30</text>
+<text x="822" y="110" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#F0883E" letter-spacing="2">THE DAY OF 2026-12-01</text>
 <text x="820" y="172" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="56" font-weight="700" fill="#F5F7FA" letter-spacing="-1">7</text>
 <text x="822" y="196" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8B949E">wake-ups across 17 agents <tspan fill="#4A515B">· 44 in the org</tspan></text>
 <line x1="822" y1="217" x2="1146" y2="217" stroke="#232830"/>
@@ -448,6 +448,6 @@
 <text x="1150" y="190" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="104" font-weight="700" fill="#F5F7FA">17</text><text x="1150" y="232" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="30" fill="#8B949E">agents on duty</text>
 <text x="1150" y="340" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="104" font-weight="700" fill="#F5F7FA">7</text><text x="1150" y="382" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="30" fill="#8B949E">wake-ups</text>
 <text x="1150" y="490" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="104" font-weight="700" fill="#F5F7FA">0</text><text x="1150" y="532" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="30" fill="#8B949E">errors</text>
-<text x="1150" y="630" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="28" fill="#F0883E">2026-11-30</text></g>
+<text x="1150" y="630" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="28" fill="#F0883E">2026-12-01</text></g>
 <text x="34" y="616" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="12.5" fill="#4A515B" class="wide">A building per agent. Lit windows: it worked that day. Counters only, never the contents.</text>
 </svg>
