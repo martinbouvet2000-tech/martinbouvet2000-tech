@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "date": "2026-12-01",
- "generated_at": "2026-12-01T09:11",
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02T09:38",
  "agents": {
   "active": 17,
   "total": 44
  },
  "today": {
-  "wakes": 7,
-  "done": 7,
+  "wakes": 8,
+  "done": 8,
   "errors": 0,
   "capped": 0,
   "by_hour": [
@@ -21,7 +21,7 @@
    0,
    0,
    0,
-   7,
+   8,
    0,
    0,
    0,
@@ -49,7 +49,7 @@
   "ready": 2
  },
  "vault": {
-  "writes": 0
+  "writes": 1
  },
  "tests": {
   "declared": 1441
@@ -82,8 +82,8 @@
    "name": "Le Prospecteur",
    "quarter": "business",
    "role": "Looks for small businesses the audit offer could help.",
-   "wakes": 0,
-   "done": 0,
+   "wakes": 1,
+   "done": 1,
    "errors": 0,
    "capped": 0,
    "in_hospital": false
@@ -126,8 +126,8 @@
    "name": "L'École",
    "quarter": "ecole",
    "role": "Keeps the school calendar and prepares what is due next.",
-   "wakes": 2,
-   "done": 2,
+   "wakes": 1,
+   "done": 1,
    "errors": 0,
    "capped": 0,
    "in_hospital": false
@@ -225,8 +225,8 @@
    "name": "Le Relecteur",
    "quarter": "ecole",
    "role": "Rereads every draft before Martin sees it.",
-   "wakes": 0,
-   "done": 0,
+   "wakes": 1,
+   "done": 1,
    "errors": 0,
    "capped": 0,
    "in_hospital": false
