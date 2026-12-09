@@ -1,6 +1,6 @@
 """Generate the project covers used in the profile README.
 
-One system, three projects: same grid, same type scale, same restrained accent;
+One system, five projects: same grid, same type scale, same restrained accent;
 a different concept glyph per project. Stdlib only, no network.
 
     python scripts/build_covers.py
@@ -58,25 +58,65 @@ def couple_glyph() -> str:
     return "".join(p)
 
 
-def cortex_glyph() -> str:
-    """Cortex: a handout in, a study system out."""
-    p = ['<g transform="translate(908,124)">']
-    p.append(f'<rect x="-40" y="-46" width="62" height="86" rx="6" fill="none" stroke="{T["muted"]}"/>')
-    for i, wdt in enumerate((40, 40, 26)):
-        p.append(f'<path d="M-28 {-26 + i * 16}h{wdt}" stroke="{T["muted"]}" stroke-opacity=".8"/>')
-    p.append(f'<path d="M34 -3h26" stroke="{T["accent"]}" stroke-width="2"/>')
-    p.append(f'<path d="M56 -8l8 5-8 5z" fill="{T["accent"]}"/>')
-    p.append(f'<rect x="72" y="-40" width="74" height="30" rx="6" fill="none" stroke="{T["accent"]}"/>')
-    p.append(f'<rect x="72" y="4" width="74" height="30" rx="6" fill="none" stroke="{T["accent"]}"/>')
-    p.append(f'<text x="109" y="-21" text-anchor="middle" font-family="{T["mono"]}" font-size="9" '
-             f'fill="{T["text"]}">SHEET</text>')
-    p.append(f'<text x="109" y="23" text-anchor="middle" font-family="{T["mono"]}" font-size="9" '
-             f'fill="{T["text"]}">QUIZ</text>')
-    for i, r in enumerate((3, 3.5, 4, 4.5, 5)):
-        p.append(f'<circle cx="{176 + i * 18}" cy="-3" r="{r}" fill="{T["accent"]}" '
-                 f'fill-opacity="{0.25 + i * 0.15:.2f}"/>')
-    p.append(f'<text x="212" y="30" text-anchor="middle" font-family="{T["mono"]}" font-size="9" '
-             f'fill="{T["muted"]}">D+1 · 3 · 7 · 14 · 30</text>')
+def gates_glyph() -> str:
+    """Claude Code Stage 4: four maturity levels, the last one gated by hooks and CI."""
+    p = ['<g transform="translate(900,150)">']
+    for i, h in enumerate((22, 40, 60, 84)):
+        x = i * 52
+        last = i == 3
+        p.append(f'<rect x="{x}" y="{-h}" width="34" height="{h}" rx="4" '
+                 f'fill="{T["accent"] if last else "none"}" fill-opacity="{0.16 if last else 0}" '
+                 f'stroke="{T["accent"] if last else T["muted"]}" stroke-opacity="{1 if last else .7}"/>')
+        p.append(f'<text x="{x + 17}" y="22" text-anchor="middle" font-family="{T["mono"]}" '
+                 f'font-size="10" fill="{T["text"] if last else T["muted"]}">S{i + 1}</text>')
+    p.append(f'<rect x="223" y="-104" width="22" height="18" rx="3" fill="{T["bg"]}" stroke="{T["accent"]}"/>')
+    p.append(f'<path d="M228 -104v-6a6 6 0 0 1 12 0v6" fill="none" stroke="{T["accent"]}"/>')
+    p.append(f'<path d="M-8 0h250" stroke="{T["border"]}"/>')
+    p.append(f'<text x="117" y="46" text-anchor="middle" font-family="{T["mono"]}" font-size="10" '
+             f'fill="{T["muted"]}">HOOKS · CI · BUDGETS · DRIFT GUARD</text>')
+    p.append("</g>")
+    return "".join(p)
+
+
+# Shows per season in the published index (site/data/shows.json, 2026-10-23).
+PODIUM_SEASONS = (351, 98, 27, 348, 102, 24, 21, 20, 21, 20, 11, 11, 14, 18, 7, 6, 2, 2)
+
+
+def runway_glyph() -> str:
+    """Podium: the 18 indexed seasons as a skyline; the two ready-to-wear weeks lit."""
+    p = ['<g transform="translate(858,170)">']
+    top = max(PODIUM_SEASONS)
+    for i, n in enumerate(PODIUM_SEASONS):
+        h = max(3, 120 * (n / top) ** 0.6)
+        x = i * 15
+        p.append(f'<rect x="{x}" y="{-h:.1f}" width="9" height="{h:.1f}" rx="2" '
+                 f'fill="{T["accent"] if n >= 300 else T["muted"]}" fill-opacity="{1 if n >= 300 else .55}"/>')
+    p.append(f'<path d="M-6 8h276" stroke="{T["border"]}"/>')
+    p.append(f'<text x="0" y="28" font-family="{T["mono"]}" font-size="10" fill="{T["muted"]}">'
+             f'18 SEASONS · 1,103 SHOWS · 587 HOUSES</text>')
+    p.append("</g>")
+    return "".join(p)
+
+
+def stamp_glyph() -> str:
+    """Cachet: an invoice, its stamp, and the two checkers it goes through."""
+    p = ['<g transform="translate(880,128)">']
+    p.append(f'<rect x="-36" y="-56" width="78" height="104" rx="6" fill="none" stroke="{T["muted"]}"/>')
+    for i, wdt in enumerate((52, 52, 34, 44)):
+        p.append(f'<path d="M-24 {-38 + i * 14}h{wdt}" stroke="{T["muted"]}" stroke-opacity=".8"/>')
+    p.append(f'<circle cx="28" cy="30" r="22" fill="{T["bg"]}" stroke="{T["accent"]}" stroke-width="2"/>')
+    p.append(f'<circle cx="28" cy="30" r="16" fill="none" stroke="{T["accent"]}" stroke-dasharray="2 3"/>')
+    p.append(f'<path d="M20 30l6 6 11-12" fill="none" stroke="{T["accent"]}" stroke-width="2" '
+             f'stroke-linecap="round" stroke-linejoin="round"/>')
+    p.append(f'<path d="M62 -4h30" stroke="{T["accent"]}" stroke-width="2"/>')
+    p.append(f'<path d="M88 -9l8 5-8 5z" fill="{T["accent"]}"/>')
+    for i, (label, n) in enumerate((("PDF CHECKS", "18"), ("FACTUR-X XML", "12"))):
+        y = -40 + i * 44
+        p.append(f'<rect x="108" y="{y}" width="150" height="32" rx="6" fill="none" stroke="{T["accent"]}"/>')
+        p.append(f'<text x="120" y="{y + 20}" font-family="{T["mono"]}" font-size="10" '
+                 f'fill="{T["text"]}">{label}</text>')
+        p.append(f'<text x="246" y="{y + 21}" text-anchor="end" font-family="{T["mono"]}" font-size="13" '
+                 f'fill="{T["accent"]}">{n}</text>')
     p.append("</g>")
     return "".join(p)
 
@@ -86,22 +126,31 @@ PROJECTS = [
      "tagline": "A second brain that works while you sleep.", "glyph": night_glyph,
      "readouts": [("STATUS", "OPEN SOURCE · v0.3", True), ("TESTS", "129", False),
                   ("CI TARGETS", "LINUX · WIN · DOCKER", False), ("RUNS", "NIGHTLY · 00:30", False)]},
-    {"slug": "nous-deux", "index": "02", "kind": "PRODUCT", "name": "Nous Deux",
+    {"slug": "claude-code-stage-4", "index": "02", "kind": "DEVELOPER TOOLING", "name": "Claude Code Stage 4",
+     "tagline": "Gates an AI agent cannot talk its way past.", "glyph": gates_glyph,
+     "readouts": [("STATUS", "OPEN SOURCE", True), ("PRACTICES", "14", False),
+                  ("ENFORCED BY", "HOOKS · CI", False), ("INSTALL", "NPX SKILLS ADD", False)]},
+    {"slug": "podium", "index": "03", "kind": "DATA × DESIGN", "name": "Podium",
+     "tagline": "Every 2026 fashion week, indexed.", "glyph": runway_glyph,
+     "readouts": [("STATUS", "LIVE · OPEN SOURCE", True), ("SHOWS", "1,103", False),
+                  ("HOUSES", "587", False), ("SEASONS", "18", False)]},
+    {"slug": "cachet", "index": "04", "kind": "PRODUCT", "name": "Cachet",
+     "tagline": "E-invoicing compliance for very small businesses.", "glyph": stamp_glyph,
+     "readouts": [("STATUS", "LIVE", True), ("TESTS", "150 UNIT · 49 E2E", False),
+                  ("LIGHTHOUSE", "100 A11Y · SEO", False), ("CODE", "PRIVATE", False)]},
+    {"slug": "nous-deux", "index": "05", "kind": "PRODUCT", "name": "Nous Deux",
      "tagline": "Warm product, paranoid backend.", "glyph": couple_glyph,
      "readouts": [("STATUS", "LIVE", True), ("TESTS", "430", False),
                   ("MIGRATIONS", "24", False), ("SIGN-UPS", "CAPPED AT 2", False)]},
-    {"slug": "cortex", "index": "03", "kind": "PRODUCT", "name": "Cortex",
-     "tagline": "Course handout in, study system out.", "glyph": cortex_glyph,
-     "readouts": [("STATUS", "LIVE · DEMO MODE", True), ("TESTS", "33", False),
-                  ("BILLING", "STRIPE", False), ("CODE", "PRIVATE", False)]},
 ]
 
 
 def readouts(p) -> str:
-    """The instrument row: four values you can check against the repo."""
-    out = []
-    for i, (label, value, live) in enumerate(p["readouts"]):
-        x = 64 + i * 178
+    """The instrument row: four values you can check against the repo.
+    Columns are as wide as their longest text, so a long value never runs
+    into the next one."""
+    out, x = [], 64
+    for label, value, live in p["readouts"]:
         out.append(f'<text x="{x}" y="196" font-family="{T["mono"]}" font-size="10" '
                    f'fill="{T["muted"]}" letter-spacing="1.8">{label}</text>')
         vx = x + (14 if live else 0)
@@ -109,6 +158,7 @@ def readouts(p) -> str:
             out.append(f'<circle cx="{x + 4}" cy="{214}" r="3.5" fill="{T["accent"]}"/>')
         out.append(f'<text x="{vx}" y="219" font-family="{T["mono"]}" font-size="14" '
                    f'fill="{T["text"]}">{value}</text>')
+        x += round(max(len(value) * 8.5 + (vx - x), len(label) * 7.8, 110)) + 34
     return "".join(out)
 
 

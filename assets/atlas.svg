@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1206" viewBox="0 0 1200 1206" role="img" aria-labelledby="at ad">
+<title id="at">Project atlas, May 2026 to December 2026</title>
+<desc id="ad">25 projects on one timeline, grouped by lane: Systems &amp; agents: nightshift, Founder OS, Claude Code Stage 4, percept, Saves pipeline, Business Idea Radar, Local AI lab, HAO; Creative &amp; design: Podium, Creative Intelligence Engine, ATHÉNA, Talos, Vault Desktop, This profile, Portfolio site, Aurélia, Motion Kit, Design school for Claude; Products: Cachet, Nous Deux, Cockpit, DiaBalise, Cortex, Diavie, Code Examen. 10 live, 10 with public source.</desc>
+<rect width="1200" height="1206" rx="14" fill="#08090B"/>
+<rect x=".5" y=".5" width="1199" height="1205" rx="14" fill="none" stroke="#232830"/>
+<text x="64" y="56" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="14" fill="#F0883E" letter-spacing="2.6">ATLAS / MAY 2026 → DEC 2026</text>
+<text x="64" y="96" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="32" font-weight="700" fill="#F5F7FA">25 projects, one timeline</text>
+<text x="1022" y="96" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8B949E">public source</text>
+<path d="M1010 86l6 6-6 6-6-6z" fill="#F5F7FA"/>
+<text x="920" y="96" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8B949E">paused</text>
+<rect x="892" y="88" width="20" height="7" rx="3.5" fill="#4A515B" fill-opacity="1.0"/>
+<text x="834" y="96" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8B949E">done</text>
+<rect x="806" y="88" width="20" height="7" rx="3.5" fill="#8B949E" fill-opacity="0.7"/>
+<text x="692" y="96" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8B949E">in progress</text>
+<rect x="664" y="88" width="20" height="7" rx="3.5" fill="#C9D1D9" fill-opacity="0.9"/>
+<text x="606" y="96" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8B949E">live</text>
+<rect x="578" y="88" width="20" height="7" rx="3.5" fill="#F0883E" fill-opacity="1.0"/>
+<line x1="340.0" y1="136" x2="340.0" y2="1152" stroke="#171B21"/>
+<text x="344.0" y="130" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="12" fill="#4A515B" letter-spacing="1.4">MAY</text>
+<line x1="406.8" y1="136" x2="406.8" y2="1152" stroke="#171B21"/>
+<text x="410.8" y="130" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="12" fill="#4A515B" letter-spacing="1.4">JUN</text>
+<line x1="471.5" y1="136" x2="471.5" y2="1152" stroke="#171B21"/>
+<text x="475.5" y="130" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="12" fill="#4A515B" letter-spacing="1.4">JUL</text>
+<line x1="538.3" y1="136" x2="538.3" y2="1152" stroke="#171B21"/>
+<text x="542.3" y="130" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="12" fill="#4A515B" letter-spacing="1.4">AUG</text>
+<line x1="605.1" y1="136" x2="605.1" y2="1152" stroke="#171B21"/>
+<text x="609.1" y="130" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="12" fill="#4A515B" letter-spacing="1.4">SEP</text>
+<line x1="669.7" y1="136" x2="669.7" y2="1152" stroke="#171B21"/>
+<text x="673.7" y="130" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="12" fill="#4A515B" letter-spacing="1.4">OCT</text>
+<line x1="736.5" y1="136" x2="736.5" y2="1152" stroke="#171B21"/>
+<text x="740.5" y="130" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="12" fill="#4A515B" letter-spacing="1.4">NOV</text>
+<line x1="801.2" y1="136" x2="801.2" y2="1152" stroke="#171B21"/>
+<text x="805.2" y="130" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="12" fill="#4A515B" letter-spacing="1.4">DEC</text>
+<line x1="818.4" y1="136" x2="818.4" y2="1152" stroke="#F0883E" stroke-opacity=".45" stroke-dasharray="2 4"/>
+<text x="900" y="130" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="12" fill="#4A515B" letter-spacing="1.4">PROOF</text>
+<text x="64" y="176" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#F0883E" letter-spacing="2.2">SYSTEMS &amp; AGENTS<tspan fill="#4A515B">  08</tspan></text>
+<line x1="64" y1="185" x2="1136" y2="185" stroke="#232830"/>
+<text x="64" y="212" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="17" fill="#F5F7FA">nightshift</text>
+<rect x="380.9" y="202" width="338.4" height="8" rx="4" fill="#F0883E" fill-opacity="1.0"/>
+<path d="M729.3 199l6 6-6 6-6-6z" fill="#F5F7FA"/>
+<text x="900" y="212" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8B949E">129 tests · v0.3.0</text>
+<text x="64" y="244" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="17" fill="#F5F7FA">Founder OS</text>
+<rect x="697.7" y="234" width="105.6" height="8" rx="4" fill="#F0883E" fill-opacity="1.0"/>
+<text x="900" y="244" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8B949E">44 agents · 1,441 tests</text>
+<text x="64" y="276" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="17" fill="#F5F7FA">Claude Code Stage 4</text>
+<rect x="654.6" y="266" width="8.0" height="8" rx="4" fill="#F0883E" fill-opacity="1.0"/>
+<path d="M672.6 263l6 6-6 6-6-6z" fill="#F5F7FA"/>
+<text x="900" y="276" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8B949E">14 practices · blocking CI</text>
+<text x="64" y="308" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="17" fill="#F5F7FA">percept</text>
+<rect x="738.7" y="298" width="8.0" height="8" rx="4" fill="#C9D1D9" fill-opacity="0.9"/>
+<text x="900" y="308" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8B949E">116 tests · 11/11 impacts</text>
+<text x="64" y="340" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="17" fill="#F5F7FA">Saves pipeline</text>
+<rect x="380.9" y="330" width="431.0" height="8" rx="4" fill="#F0883E" fill-opacity="1.0"/>
+<text x="900" y="340" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8B949E">16 steps · 351 videos</text>
+<text x="64" y="372" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="17" fill="#8B949E">Business Idea Radar</text>
+<rect x="372.3" y="362" width="280.2" height="8" rx="4" fill="#4A515B" fill-opacity="1.0"/>
+<path d="M662.5 359l6 6-6 6-6-6z" fill="#F5F7FA"/>
+<text x="900" y="372" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8B949E">60 tests · CI</text>
+<text x="64" y="404" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="17" fill="#F5F7FA">Local AI lab</text>
+<rect x="781.8" y="394" width="8.0" height="8" rx="4" fill="#C9D1D9" fill-opacity="0.9"/>
+<text x="900" y="404" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8B949E">router 10/11 · 2.4 Wh</text>
+<text x="64" y="436" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="17" fill="#8B949E">HAO</text>
+<rect x="396.0" y="426" width="202.6" height="8" rx="4" fill="#4A515B" fill-opacity="1.0"/>
+<text x="900" y="436" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8B949E">14/14 tests · 7 tools</text>
+<text x="64" y="494" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#F0883E" letter-spacing="2.2">CREATIVE &amp; DESIGN<tspan fill="#4A515B">  10</tspan></text>
+<line x1="64" y1="503" x2="1136" y2="503" stroke="#232830"/>
+<text x="64" y="530" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="17" fill="#F5F7FA">Podium</text>
+<rect x="717.1" y="520" width="8.0" height="8" rx="4" fill="#F0883E" fill-opacity="1.0"/>
+<path d="M735.1 517l6 6-6 6-6-6z" fill="#F5F7FA"/>
+<text x="900" y="530" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8B949E">1,103 shows · 587 houses</text>
+<text x="64" y="562" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="17" fill="#F5F7FA">Creative Intelligence Engine</text>
+<rect x="792.6" y="552" width="8.0" height="8" rx="4" fill="#C9D1D9" fill-opacity="0.9"/>
+<text x="900" y="562" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8B949E">loop proven on Lab 01</text>
+<text x="64" y="594" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="17" fill="#8B949E">ATHÉNA</text>
+<rect x="680.5" y="584" width="12.9" height="8" rx="4" fill="#4A515B" fill-opacity="1.0"/>
+<text x="900" y="594" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8B949E">13 components · 3 formats</text>
+<text x="64" y="626" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="17" fill="#F5F7FA">Talos</text>
+<rect x="803.3" y="616" width="8.0" height="8" rx="4" fill="#C9D1D9" fill-opacity="0.9"/>
+<text x="900" y="626" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8B949E">0.66 ms / frame</text>
+<text x="64" y="658" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="17" fill="#F5F7FA">Vault Desktop</text>
+<rect x="693.4" y="648" width="109.9" height="8" rx="4" fill="#C9D1D9" fill-opacity="0.9"/>
+<text x="900" y="658" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8B949E">4 audits passed</text>
+<text x="64" y="690" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="17" fill="#F5F7FA">This profile</text>
+<rect x="650.3" y="680" width="168.1" height="8" rx="4" fill="#F0883E" fill-opacity="1.0"/>
+<path d="M828.4 677l6 6-6 6-6-6z" fill="#F5F7FA"/>
+<text x="900" y="690" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8B949E">stdlib only · daily</text>
+<text x="64" y="722" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="17" fill="#F5F7FA">Portfolio site</text>
+<rect x="650.3" y="712" width="90.5" height="8" rx="4" fill="#F0883E" fill-opacity="1.0"/>
+<path d="M750.8 709l6 6-6 6-6-6z" fill="#F5F7FA"/>
+<text x="900" y="722" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8B949E">5 case studies</text>
+<text x="64" y="754" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="17" fill="#8B949E">Aurélia</text>
+<rect x="404.7" y="744" width="245.7" height="8" rx="4" fill="#4A515B" fill-opacity="1.0"/>
+<path d="M660.3 741l6 6-6 6-6-6z" fill="#F5F7FA"/>
+<text x="900" y="754" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8B949E">Shopify theme</text>
+<text x="64" y="786" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="17" fill="#F5F7FA">Motion Kit</text>
+<rect x="687.0" y="776" width="8.0" height="8" rx="4" fill="#C9D1D9" fill-opacity="0.9"/>
+<text x="900" y="786" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8B949E">8 attributes · 0 deps</text>
+<text x="64" y="818" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="17" fill="#8B949E">Design school for Claude</text>
+<rect x="687.0" y="808" width="10.8" height="8" rx="4" fill="#4A515B" fill-opacity="1.0"/>
+<text x="900" y="818" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8B949E">agreement 0.5 → 0.73</text>
+<text x="64" y="876" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#F0883E" letter-spacing="2.2">PRODUCTS<tspan fill="#4A515B">  07</tspan></text>
+<line x1="64" y1="885" x2="1136" y2="885" stroke="#232830"/>
+<text x="64" y="912" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="17" fill="#F5F7FA">Cachet</text>
+<rect x="646.0" y="902" width="153.0" height="8" rx="4" fill="#F0883E" fill-opacity="1.0"/>
+<text x="900" y="912" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8B949E">199 tests · Lighthouse 100</text>
+<text x="64" y="944" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="17" fill="#F5F7FA">Nous Deux</text>
+<rect x="352.9" y="934" width="303.9" height="8" rx="4" fill="#F0883E" fill-opacity="1.0"/>
+<path d="M666.8 931l6 6-6 6-6-6z" fill="#F5F7FA"/>
+<text x="900" y="944" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8B949E">430 tests · 24 migrations</text>
+<text x="64" y="976" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="17" fill="#F5F7FA">Cockpit</text>
+<rect x="646.0" y="966" width="140.1" height="8" rx="4" fill="#C9D1D9" fill-opacity="0.9"/>
+<text x="900" y="976" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8B949E">173 versions · 221 tests</text>
+<text x="64" y="1008" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="17" fill="#F5F7FA">DiaBalise</text>
+<rect x="665.4" y="998" width="140.1" height="8" rx="4" fill="#8B949E" fill-opacity="0.7"/>
+<text x="900" y="1008" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8B949E">97% safe on 300 questions</text>
+<text x="64" y="1040" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="17" fill="#8B949E">Cortex</text>
+<rect x="484.4" y="1030" width="284.5" height="8" rx="4" fill="#4A515B" fill-opacity="1.0"/>
+<text x="900" y="1040" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8B949E">security-tested · demo live</text>
+<text x="64" y="1072" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="17" fill="#8B949E">Diavie</text>
+<rect x="557.7" y="1062" width="92.7" height="8" rx="4" fill="#4A515B" fill-opacity="1.0"/>
+<path d="M660.3 1059l6 6-6 6-6-6z" fill="#F5F7FA"/>
+<text x="900" y="1072" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8B949E">offline · 0 deps</text>
+<text x="64" y="1104" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="17" fill="#F5F7FA">Code Examen</text>
+<rect x="376.6" y="1094" width="275.9" height="8" rx="4" fill="#F0883E" fill-opacity="1.0"/>
+<path d="M662.5 1091l6 6-6 6-6-6z" fill="#F5F7FA"/>
+<text x="900" y="1104" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8B949E">458 questions</text>
+<text x="64" y="1180" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace" font-size="12" fill="#4A515B" letter-spacing="1.2">10 LIVE · 10 PUBLIC SOURCE · DRAWN FROM ASSETS/PROJECTS.JSON · UPDATED 2026-12-09</text>
+</svg>

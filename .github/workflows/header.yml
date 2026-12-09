@@ -10,6 +10,9 @@ on:
       - scripts/build_header.py
       - scripts/build_nightly.py
       - scripts/build_ville.py
+      - scripts/build_covers.py
+      - scripts/build_atlas.py
+      - assets/projects.json
 
 permissions:
   contents: write
@@ -34,9 +37,19 @@ jobs:
       # Same for the city map: no new day without the laptop, but an honest age.
       - name: Redraw the city
         run: python scripts/build_ville.py
+      # Covers, atlas and the README index all come from assets/projects.json:
+      # an edit to that file on GitHub redraws all three.
+      - name: Redraw covers and the atlas
+        run: |
+          python scripts/build_covers.py
+          python scripts/build_atlas.py
+      # A data file that breaks a rule (a repo link on closed source, an
+      # unknown status...) fails here instead of reaching the profile.
+      - name: Test
+        run: python -m unittest discover tests
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/header.svg assets/nightly.svg assets/ville.svg
+          git add assets/header.svg assets/nightly.svg assets/ville.svg assets/atlas.svg assets/covers README.md
           git diff --cached --quiet || git commit -m "chore: refresh the header" && git push
