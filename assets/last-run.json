@@ -1,13 +1,13 @@
 {
-  "run_id": "2026-12-02_0607",
-  "night": "2026-12-02",
-  "finished_at": "2026-12-02T09:30:06",
+  "run_id": "2026-12-10_1304",
+  "night": "2026-12-10",
+  "finished_at": "2026-12-10T13:04:21",
   "model": "claude-sonnet-5",
-  "since": "2026-12-02",
-  "notes": 0,
+  "since": "2026-12-10",
+  "notes": 5,
   "links": 0,
-  "proposals": 9,
-  "vault_notes": "2049",
-  "orphans": "3",
-  "links_per_note": "4.78"
+  "proposals": 6,
+  "vault_notes": "4561",
+  "orphans": "105",
+  "links_per_note": "9.2"
 }
