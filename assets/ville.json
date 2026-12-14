@@ -1,15 +1,15 @@
 {
  "schema": 1,
- "date": "2026-12-13",
- "generated_at": "2026-12-14T05:07",
+ "date": "2026-12-14",
+ "generated_at": "2026-12-15T00:27",
  "agents": {
   "active": 17,
   "total": 44
  },
  "today": {
-  "wakes": 18,
-  "done": 15,
-  "errors": 3,
+  "wakes": 29,
+  "done": 22,
+  "errors": 7,
   "capped": 0,
   "by_hour": [
    0,
@@ -20,26 +20,26 @@
    0,
    0,
    0,
-   0,
-   0,
-   0,
-   0,
+   2,
    8,
-   1,
-   2,
-   0,
-   0,
-   0,
-   2,
-   0,
-   0,
-   2,
+   4,
    3,
+   2,
+   0,
+   7,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0
   ]
  },
  "hospital": {
-  "patients": 0
+  "patients": 1
  },
  "studio": {
   "no_capture": 0,
@@ -49,7 +49,7 @@
   "ready": 2
  },
  "vault": {
-  "writes": 1
+  "writes": 0
  },
  "tests": {
   "declared": 1441
@@ -60,8 +60,8 @@
    "name": "Le Patron",
    "quarter": "mairie",
    "role": "Reads every report, decides what reaches Martin and hands work to the quarters.",
-   "wakes": 5,
-   "done": 5,
+   "wakes": 4,
+   "done": 4,
    "errors": 0,
    "capped": 0,
    "in_hospital": false
@@ -71,8 +71,8 @@
    "name": "Le Comptoir",
    "quarter": "business",
    "role": "Runs the business quarter and sets the day's order for its agents.",
-   "wakes": 0,
-   "done": 0,
+   "wakes": 2,
+   "done": 2,
    "errors": 0,
    "capped": 0,
    "in_hospital": false
@@ -82,8 +82,8 @@
    "name": "Le Prospecteur",
    "quarter": "business",
    "role": "Looks for small businesses the audit offer could help.",
-   "wakes": 0,
-   "done": 0,
+   "wakes": 2,
+   "done": 2,
    "errors": 0,
    "capped": 0,
    "in_hospital": false
@@ -104,20 +104,20 @@
    "name": "Le Tri",
    "quarter": "business",
    "role": "Sorts the inbox into piles. It reads, it never answers.",
-   "wakes": 3,
-   "done": 0,
-   "errors": 3,
+   "wakes": 10,
+   "done": 5,
+   "errors": 5,
    "capped": 0,
-   "in_hospital": false
+   "in_hospital": true
   },
   {
    "key": "compteur",
    "name": "Le Compteur",
    "quarter": "business",
    "role": "Counts what the city produced and what it cost.",
-   "wakes": 0,
+   "wakes": 2,
    "done": 0,
-   "errors": 0,
+   "errors": 2,
    "capped": 0,
    "in_hospital": false
   },
@@ -126,8 +126,8 @@
    "name": "L'École",
    "quarter": "ecole",
    "role": "Keeps the school calendar and prepares what is due next.",
-   "wakes": 2,
-   "done": 2,
+   "wakes": 3,
+   "done": 3,
    "errors": 0,
    "capped": 0,
    "in_hospital": false
@@ -225,8 +225,8 @@
    "name": "Le Relecteur",
    "quarter": "ecole",
    "role": "Rereads every draft before Martin sees it.",
-   "wakes": 1,
-   "done": 1,
+   "wakes": 0,
+   "done": 0,
    "errors": 0,
    "capped": 0,
    "in_hospital": false
@@ -236,8 +236,8 @@
    "name": "L'Hôpital",
    "quarter": "hopital",
    "role": "Admits an agent that keeps failing and lets it out once it works again.",
-   "wakes": 0,
-   "done": 0,
+   "wakes": 1,
+   "done": 1,
    "errors": 0,
    "capped": 0,
    "in_hospital": false
