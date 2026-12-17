@@ -1,36 +1,36 @@
 {
  "schema": 1,
- "date": "2026-12-16",
- "generated_at": "2026-12-17T00:41",
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T23:31",
  "agents": {
   "active": 17,
   "total": 44
  },
  "today": {
-  "wakes": 35,
-  "done": 29,
-  "errors": 6,
+  "wakes": 30,
+  "done": 25,
+  "errors": 5,
   "capped": 0,
   "by_hour": [
    0,
    0,
+   1,
    0,
    0,
    0,
    0,
    0,
-   0,
-   0,
-   0,
-   10,
-   4,
-   5,
-   4,
    6,
+   7,
+   3,
+   0,
+   0,
+   0,
+   0,
+   8,
+   4,
    1,
-   1,
-   2,
-   2,
+   0,
    0,
    0,
    0,
@@ -49,7 +49,7 @@
   "ready": 2
  },
  "vault": {
-  "writes": 0
+  "writes": 1
  },
  "tests": {
   "declared": 1441
@@ -71,8 +71,8 @@
    "name": "Le Comptoir",
    "quarter": "business",
    "role": "Runs the business quarter and sets the day's order for its agents.",
-   "wakes": 5,
-   "done": 5,
+   "wakes": 4,
+   "done": 4,
    "errors": 0,
    "capped": 0,
    "in_hospital": false
@@ -104,9 +104,9 @@
    "name": "Le Tri",
    "quarter": "business",
    "role": "Sorts the inbox into piles. It reads, it never answers.",
-   "wakes": 9,
-   "done": 4,
-   "errors": 5,
+   "wakes": 6,
+   "done": 2,
+   "errors": 4,
    "capped": 0,
    "in_hospital": true
   },
@@ -236,8 +236,8 @@
    "name": "L'Hôpital",
    "quarter": "hopital",
    "role": "Admits an agent that keeps failing and lets it out once it works again.",
-   "wakes": 2,
-   "done": 2,
+   "wakes": 0,
+   "done": 0,
    "errors": 0,
    "capped": 0,
    "in_hospital": false
