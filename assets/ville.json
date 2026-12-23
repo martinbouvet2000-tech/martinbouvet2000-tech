@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "date": "2026-12-22",
- "generated_at": "2026-12-22T17:29",
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T13:36",
  "agents": {
   "active": 17,
   "total": 44
@@ -39,7 +39,7 @@
   ]
  },
  "hospital": {
-  "patients": 1
+  "patients": 2
  },
  "studio": {
   "no_capture": 0,
@@ -119,7 +119,7 @@
    "done": 0,
    "errors": 0,
    "capped": 0,
-   "in_hospital": false
+   "in_hospital": true
   },
   {
    "key": "ecole",
